@@ -1,4 +1,4 @@
-![Team Astaroth](team-astaroth.webp)
+![Team Astaroth](team-astaroth.png)
 
 # Astharoth
 
