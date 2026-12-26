@@ -76,6 +76,17 @@ Tested scenarios:
 - Reused PID rejected through process creation-time validation.
 - Backup directory remains outside the monitored directory.
 
+## Real Sysmon Attribution Validation
+
+Validated on Windows with real Sysmon (anti_ransomware_v32):
+
+- 10 test files created in `C:\lab` from PowerShell.
+- `sysmon_suspect(r'C:\lab')` returned `(15300, 'C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe', 10)`.
+- Correct process attribution: the PID and executable that created the files, with all 10 files counted.
+- Sysmon was uninstalled after the test.
+
+This is a controlled local attribution test, not a real-ransomware efficacy claim.
+
 ## Architecture Principles
 
 Astharoth emphasizes:
