@@ -1,3 +1,5 @@
+![Team Astaroth](team-astaroth.webp)
+
 # Astharoth
 
 ## Defensive Anti-Ransomware Research & Recovery Validation
